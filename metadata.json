@@ -1,0 +1,8 @@
+{
+  "name": "Copy of BabyReverse & Translate",
+  "description": "Record your baby, hear them backwards to find hidden messages, or use AI to translate their babbles!",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
